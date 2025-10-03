@@ -138,6 +138,7 @@ export const usePlanForm: ({
       name: type === FORM_TYPE_ENUM.duplicate ? '' : plan?.name || '',
       code: type === FORM_TYPE_ENUM.duplicate ? '' : plan?.code || '',
       description: plan?.description || '',
+      scopeFarmacloud: plan?.scopeFarmacloud || '',
       entitlements:
         plan?.entitlements?.map(({ code, privileges, name, ...restEntitlement }) => ({
           featureName: name || '',
@@ -262,6 +263,7 @@ export const usePlanForm: ({
       code: string().required(''),
       interval: string().required(''),
       amountCents: string().required(''),
+      scopeFarmacloud: string().required(''),
       trialPeriod: number().typeError(translate('text_624ea7c29103fd010732ab7d')).nullable(),
       amountCurrency: string().required(''),
       entitlements: array().of(

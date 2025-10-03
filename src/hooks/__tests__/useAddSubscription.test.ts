@@ -15,6 +15,7 @@ describe('cleanPlanValues', () => {
     name: 'Test Plan',
     code: 'PLAN_CODE',
     description: 'Test Description',
+    scopeFarmacloud: 'test-scope',
     interval: PlanInterval.Monthly,
     entitlements: [],
     amountCents: '1000',

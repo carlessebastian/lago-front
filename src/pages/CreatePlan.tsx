@@ -79,6 +79,7 @@ gql`
     amountCents
     amountCurrency
     trialPeriod
+    scopeFarmacloud
     subscriptionsCount
     billChargesMonthly
     hasOverriddenPlans

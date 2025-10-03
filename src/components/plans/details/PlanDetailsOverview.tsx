@@ -69,6 +69,10 @@ export const PlanDetailsOverview = ({
                 value: plan?.code,
               },
               {
+                label: 'Scope farmacloud',
+                value: plan?.scopeFarmacloud,
+              },
+              {
                 label: translate('text_65201b8216455901fe273dc1'),
                 value: translate(getIntervalTranslationKey[plan?.interval as PlanInterval]),
               },

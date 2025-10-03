@@ -21,6 +21,7 @@ gql`
     id
     name
     code
+    scopeFarmacloud
     chargesCount
     activeSubscriptionsCount
     createdAt
@@ -126,6 +127,16 @@ const PlansList = () => {
                     </Typography>
                   </div>
                 </div>
+              ),
+            },
+            {
+              key: 'scopeFarmacloud',
+              title: 'Scope farmacloud',
+              minWidth: 180,
+              content: ({ scopeFarmacloud }) => (
+                <Typography variant="body" noWrap>
+                  {scopeFarmacloud}
+                </Typography>
               ),
             },
             {

@@ -74,6 +74,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [],
         code: 'my-plan',
         interval: PlanInterval.Monthly,
@@ -90,6 +91,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [],
         code: 'my-plan',
         interval: 'monthly',
@@ -110,6 +112,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Graduated,
@@ -140,6 +143,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -196,6 +200,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.GraduatedPercentage,
@@ -226,6 +231,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -284,6 +290,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Package,
@@ -312,6 +319,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -357,6 +365,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Percentage,
@@ -386,6 +395,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -431,6 +441,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Standard,
@@ -460,6 +471,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -503,6 +515,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Standard,
@@ -532,6 +545,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -571,6 +585,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Standard,
@@ -628,6 +643,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -708,6 +724,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Volume,
@@ -737,6 +754,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -793,6 +811,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Custom,
@@ -822,6 +841,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -868,6 +888,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [],
         code: 'my-plan',
         interval: PlanInterval.Monthly,
@@ -897,6 +918,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [],
         code: 'my-plan',
         interval: 'monthly',
@@ -933,6 +955,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Standard,
@@ -968,6 +991,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -1010,6 +1034,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             chargeModel: ChargeModelEnum.Standard,
@@ -1045,6 +1070,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [
           {
             billableMetricId: '1234',
@@ -1086,6 +1112,7 @@ describe('serializePlanInput()', () => {
         amountCents: '1',
         amountCurrency: CurrencyEnum.Eur,
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [],
         code: 'my-plan',
         interval: PlanInterval.Monthly,
@@ -1116,6 +1143,7 @@ describe('serializePlanInput()', () => {
         amountCents: 100,
         amountCurrency: 'EUR',
         billChargesMonthly: true,
+        scopeFarmacloud: "test-scope",
         charges: [],
         code: 'my-plan',
         entitlements: [

@@ -33,6 +33,7 @@ const prepare = async ({
         amountCents: 1,
         amountCurrency: CurrencyEnum.Usd,
         code: 'volume',
+        scopeFarmacloud: 'test-scope',
         interval: PlanInterval.Monthly,
         name: 'volume',
         payInAdvance: false,

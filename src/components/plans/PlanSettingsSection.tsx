@@ -116,6 +116,13 @@ export const PlanSettingsSection = memo(
             />
           </div>
 
+          <TextInputField
+            name="scopeFarmacloud"
+            label="Scope farmacloud"
+            placeholder="Enter scope farmacloud"
+            formikProps={formikProps}
+          />
+
           {shouldDisplayDescription ? (
             <div className="flex items-center">
               <TextInputField
