@@ -151,7 +151,7 @@ const Analytics = () => {
         </AnalyticsStateProvider>
         <AnalyticsStateProvider>
           <Mrr
-            blur={!isPremium || !currentUser}
+            blur={false}
             className="lg:pl-6"
             currency={selectedCurrency}
             demoMode={!isPremium || !currentUser}
@@ -162,7 +162,7 @@ const Analytics = () => {
         <Usage
           demoMode={!isPremium || !currentUser}
           className="lg:pr-6"
-          blur={!isPremium || !currentUser}
+          blur={false}
           currency={selectedCurrency}
           forceLoading={currentUserDataLoading || currentOrganizationDataLoading}
           period={periodScope}
@@ -170,7 +170,7 @@ const Analytics = () => {
         <Invoices
           demoMode={!isPremium || !currentUser}
           className="lg:pl-6"
-          blur={!isPremium || !currentUser}
+          blur={false}
           currency={selectedCurrency}
           forceLoading={currentUserDataLoading || currentOrganizationDataLoading}
           period={periodScope}
