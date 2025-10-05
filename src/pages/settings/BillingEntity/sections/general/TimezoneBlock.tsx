@@ -20,13 +20,11 @@ type TimezoneBlockProps = {
 const TimezoneBlock = ({ billingEntity }: TimezoneBlockProps) => {
   const { translate } = useInternationalization()
   const { hasPermissions } = usePermissions()
-  const { isPremium } = useCurrentUser()
 
   const { id, timezone } = billingEntity
   const timezoneConfig = getTimezoneConfig(timezone)
 
   const editTimezoneDialogRef = useRef<EditBillingEntityTimezoneDialogRef>(null)
-  const premiumWarningDialogRef = useRef<PremiumWarningDialogRef>(null)
 
   return (
     <SettingsListItem>
@@ -38,11 +36,8 @@ const TimezoneBlock = ({ billingEntity }: TimezoneBlockProps) => {
             {hasPermissions(['organizationUpdate']) && (
               <Button
                 variant="inline"
-                endIcon={isPremium ? undefined : 'sparkles'}
                 onClick={() => {
-                  isPremium
-                    ? editTimezoneDialogRef?.current?.openDialog()
-                    : premiumWarningDialogRef.current?.openDialog()
+                  editTimezoneDialogRef?.current?.openDialog()
                 }}
               >
                 {translate('text_638906e7b4f1a919cb61d0f2')}
@@ -60,7 +55,6 @@ const TimezoneBlock = ({ billingEntity }: TimezoneBlockProps) => {
       </Typography>
 
       <EditBillingEntityTimezoneDialog ref={editTimezoneDialogRef} id={id} timezone={timezone} />
-      <PremiumWarningDialog ref={premiumWarningDialogRef} />
     </SettingsListItem>
   )
 }

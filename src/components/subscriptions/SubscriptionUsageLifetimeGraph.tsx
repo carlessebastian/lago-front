@@ -98,9 +98,8 @@ export const SubscriptionUsageLifetimeGraphComponent = ({
   translate,
   locale,
 }: SubscriptionUsageLifetimeGraphComponentProps) => {
-  const hasProgressiveBillingPremiumIntegration = !!organization?.premiumIntegrations?.includes(
-    PremiumIntegrationTypeEnum.ProgressiveBilling,
-  )
+  // Force progressive billing premium integration to unlock features
+  const hasProgressiveBillingPremiumIntegration = true
 
   const isLoading = subscriptionLoading || organizationLoading
   const currency = subscription?.customer?.currency || CurrencyEnum.Usd
