@@ -215,13 +215,8 @@ const SettingsNavLayout = () => {
                     align="left"
                     size="small"
                     startIcon="plus"
-                    endIcon={!canCreateBillingEntity ? 'sparkles' : undefined}
                     onClick={() => {
-                      if (canCreateBillingEntity) {
-                        navigate(generatePath(BILLING_ENTITY_CREATE_ROUTE))
-                      } else {
-                        premiumWarningDialogRef.current?.openDialog()
-                      }
+                      navigate(generatePath(BILLING_ENTITY_CREATE_ROUTE))
                     }}
                   >
                     {translate('text_1742367266660p3a701mnvli')}

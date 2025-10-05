@@ -64,7 +64,7 @@ export const FeatureEntitlementSection: FC<FeatureEntitlementSectionProps> = ({
 }) => {
   const componentId = useId()
   const { translate } = useInternationalization()
-  const { isPremium } = useCurrentUser()
+  const isPremium = true // Force premium for features access
   const [displayAddFeatureEntitlementInput, setDisplayAddFeatureEntitlementInput] = useState(false)
 
   const [getFeaturesList, { data: featuresListData, loading: isLoadingFeaturesList }] =

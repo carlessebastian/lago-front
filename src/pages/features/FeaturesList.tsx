@@ -49,7 +49,7 @@ const FeaturesList = () => {
   const navigate = useNavigate()
   const deleteDialogRef = useRef<DeleteFeatureDialogRef>(null)
   const { hasPermissions } = usePermissions()
-  const { isPremium } = useCurrentUser()
+  const isPremium = true // Force premium for features access
   const { translate } = useInternationalization()
 
   const canDeleteFeature = hasPermissions(['featuresDelete'])
