@@ -292,16 +292,7 @@ const InvoicesList = ({
                   }
                 : null,
 
-              actions.canIssueCreditNote(invoice) && !isPremium
-                ? {
-                    startIcon: 'document',
-                    endIcon: 'sparkles',
-                    title: translate('text_636bdef6565341dcb9cfb127'),
-                    onAction: () => premiumWarningDialogRef.current?.openDialog(),
-                  }
-                : null,
-
-              actions.canIssueCreditNote(invoice) && isPremium
+              actions.canIssueCreditNote(invoice)
                 ? {
                     startIcon: 'document',
                     title: translate('text_636bdef6565341dcb9cfb127'),

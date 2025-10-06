@@ -502,16 +502,7 @@ export const CustomerInvoicesList: FC<CustomerInvoicesListProps> = ({
                   }
                 : null,
 
-              canIssueCreditNote(invoice) && !isPremium
-                ? {
-                    startIcon: 'document',
-                    endIcon: 'sparkles',
-                    title: translate('text_636bdef6565341dcb9cfb127'),
-                    onAction: () => premiumWarningDialogRef.current?.openDialog(),
-                  }
-                : null,
-
-              canIssueCreditNote(invoice) && isPremium
+              canIssueCreditNote(invoice)
                 ? {
                     startIcon: 'document',
                     title: translate('text_636bdef6565341dcb9cfb127'),
